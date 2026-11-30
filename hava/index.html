@@ -18,8 +18,8 @@
   html, body { margin: 0; padding: 0; width: 576px; height: 52px; background: transparent; overflow: hidden; }
   body { font-family: "Poppins", "Segoe UI", Arial, sans-serif; color: var(--navy); }
   #stage { position: absolute; left: 0; top: 0; width: 576px; height: 52px; }
-  .box { position: absolute; left: 0; top: 0; width: 576px; height: 52px; box-sizing: border-box; padding-right: 10px; display: flex; align-items: center; justify-content: flex-end; gap: calc(var(--u) * 14); }
-  #logo { position: absolute; left: 10px; top: 50%; width: 208px; height: 26px; margin-top: -13px; }
+  .box { position: absolute; left: 0; top: 0; width: 576px; height: 52px; box-sizing: border-box; padding: 0 10px; display: flex; align-items: center; justify-content: flex-end; gap: calc(var(--u) * 14); }
+  #logo { flex: 0 1 244px; min-width: 0; height: 30px; margin-right: auto; object-fit: contain; object-position: left center; }
   .card { display: flex; align-items: center; gap: calc(var(--u) * 7); }
   .divider { width: 1px; height: calc(var(--u) * 70); background: linear-gradient(to bottom, transparent, var(--sky), transparent); border-radius: 99px; }
   .icon { width: calc(var(--u) * 66); height: calc(var(--u) * 66); flex: none; }
@@ -66,8 +66,8 @@
 </head>
 <body>
 <div id="stage">
-<img id="logo" src="logo.png" alt="Başkent Üniversitesi Alanya Uygulama ve Araştırma Merkezi">
 <div class="box">
+<img id="logo" src="logo.png" alt="Başkent Üniversitesi Alanya Uygulama ve Araştırma Merkezi">
 
   <!-- TARİH -->
   <div class="card">
