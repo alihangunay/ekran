@@ -13,15 +13,15 @@
     --blue: #2F6FDB;
     --sky: #8DB4F0;
     --muted: #3C4F82;
-    --u: 0.85px;
+    --u: 0.255px; /* 0.85 x (576/1920) : tasarım 1920 genişlikteydi, 576'ya küçültüldü */
   }
-  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+  html, body { margin: 0; padding: 0; width: 576px; height: 52px; background: transparent; overflow: hidden; }
   body { font-family: "Poppins", "Segoe UI", Arial, sans-serif; color: var(--navy); }
-  #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 120px; transform-origin: 0 0; }
-  .box { position: absolute; left: 0; top: 0; width: 1920px; height: 120px; box-sizing: border-box; padding-right: 110px; display: flex; align-items: center; justify-content: flex-end; gap: calc(var(--u) * 14); }
-  #logo { position: absolute; left: 110px; top: 50%; width: 520px; height: 65px; margin-top: -32.5px; }
+  #stage { position: absolute; left: 0; top: 0; width: 576px; height: 52px; }
+  .box { position: absolute; left: 0; top: 0; width: 576px; height: 52px; box-sizing: border-box; padding-right: 33px; display: flex; align-items: center; justify-content: flex-end; gap: calc(var(--u) * 14); }
+  #logo { position: absolute; left: 33px; top: 50%; width: 156px; height: 19.5px; margin-top: -9.75px; }
   .card { display: flex; align-items: center; gap: calc(var(--u) * 7); }
-  .divider { width: calc(var(--u) * 0.9); height: calc(var(--u) * 70); background: linear-gradient(to bottom, transparent, var(--sky), transparent); border-radius: 99px; }
+  .divider { width: 1px; height: calc(var(--u) * 70); background: linear-gradient(to bottom, transparent, var(--sky), transparent); border-radius: 99px; }
   .icon { width: calc(var(--u) * 66); height: calc(var(--u) * 66); flex: none; }
   .icon svg { width: 100%; height: 100%; overflow: visible; display: block; }
   .txt { display: flex; flex-direction: column; justify-content: center; }
@@ -193,8 +193,6 @@
 
 <script>
 (function () {
-  function fit() { document.getElementById("stage").style.transform = "scale(" + (window.innerWidth / 1920) + ")"; }
-  fit(); window.addEventListener("resize", fit);
   var TZ = "Europe/Istanbul";
   var LAT = 36.5436, LON = 31.9998; // Alanya
   function $(id) { return document.getElementById(id); }

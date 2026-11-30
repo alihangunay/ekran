@@ -8,11 +8,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #172a52; font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
-  #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 120px; background: #172a52; transform-origin: 0 0; }
+  html, body { margin: 0; padding: 0; width: 575px; height: 38px; overflow: hidden; background: #172a52; font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
+  #stage { position: absolute; left: 0; top: 0; width: 575px; height: 38px; background: #172a52; }
   .view { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; }
   .view.on { opacity: 1; }
-  #iletisim svg { width: 1920px; height: 120px; display: block; }
+  #iletisim svg { width: 575px; height: 38px; display: block; }
   #duyuru { display: flex; align-items: center; }
   #dicon { flex: none; margin-left: 64px; width: 56px; height: 56px; }
   #dwrap { flex: 1; overflow: hidden; margin: 0 64px 0 28px; white-space: nowrap; }
@@ -34,8 +34,5 @@
 </svg>
   </div>
 </div>
-<script>
-(function(){function fit(){document.getElementById("stage").style.transform="scale("+(window.innerWidth/1920)+")";}fit();window.addEventListener("resize",fit);})();
-</script>
 </body>
 </html>
